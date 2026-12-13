@@ -6,6 +6,8 @@ so I asked ChatGPT to make this for me <br>
 
 
 ### Requirments
+mcpfs.exe ,you can get it from <br>
+https://github.com/BenFreedomWalker/MCPFS-Rust/releases/download/1.0.0/mcpfs.exe <br>
 A model file ,something like gemma-4-e2b-it-rust.Q3_K_M.gguf<br>
 and the llama-cpp <br>
 https://github.com/ggml-org/llama.cpp/releases
