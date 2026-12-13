@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mcpfs": {
+      "command": "C:\\Users\\Sed\\Documents\\MCPFS-RUST\\target\\release\\mcpfs.exe",
+      "args": [],
+      "cwd": "D:\\Documents\\Code"
+    }
+  }
+}
